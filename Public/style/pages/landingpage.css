@@ -1,0 +1,96 @@
+.hero {
+    padding: 5.5rem 0 4rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero .title h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+}
+
+.hero .title h2 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: var(--accent-gold);
+    font-weight: 600;
+}
+
+.buttonmenu {
+    padding: 3.5rem 0;
+    text-align: center;
+}
+
+.buttonmenu .text h3 {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    margin-bottom: 1.25rem;
+}
+
+.buttonmenu button {
+    background-color: var(--accent-gold);
+    color: #0f1110;
+    border: none;
+    padding: 0.9rem 2.2rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.buttonmenu button:hover {
+    background-color: var(--accent-gold-hover);
+    transform: translateY(-2px);
+}
+
+.landing-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.landing-cards .info,
+.landing-cards .location {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 1.75rem;
+}
+
+.landing-cards p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.link-group {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.link-group a {
+    display: inline-block;
+    padding: 0.5rem 1.1rem;
+    background-color: var(--badge-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.link-group a:hover {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+}

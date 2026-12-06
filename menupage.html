@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Menu — Hokky Resto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Public/style/components/style.css">
+    <link rel="stylesheet" href="Public/style/pages/menupage.css">
+</head>
+<body>
+    <header>
+        <div class="navbar"></div>
+    </header>
+
+    <main class="container">
+        <section class="menu-header">
+            <span class="eyebrow">HOKKY RESTO CATALOG</span>
+            <h1>Daftar Menu & Minuman</h1>
+            <p>Pilih kategori hidangan serta opsi penyajian (Hot, Cold, Less Sugar, Zero Sugar, atau tingkat kepedasan).</p>
+        </section>
+
+        <div class="filter-bar">
+            <button type="button" class="filter-btn active" data-filter="all">Semua Menu (20)</button>
+            <button type="button" class="filter-btn" data-filter="makanan">Makanan (12)</button>
+            <button type="button" class="filter-btn" data-filter="minuman">Minuman (6)</button>
+            <button type="button" class="filter-btn" data-filter="desert">Dessert (2)</button>
+        </div>
+
+        <section id="menu-grid" class="menu-grid" aria-live="polite"></section>
+    </main>
+
+    <footer id="footer-slot"></footer>
+
+    <script src="Public/Script/components-loader.js"></script>
+    <script src="Public/Script/menu-loader.js"></script>
+</body>
+</html>
